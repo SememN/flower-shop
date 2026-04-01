@@ -1,0 +1,27 @@
+# Excluded workshop materials
+Дизайн/
+API документация/
+
+# Database files
+products.db
+flower_shop/products.db
+
+# Python virtual environment
+flower_shop/venv/
+venv/
+
+# Uploaded images (runtime data)
+flower_shop/images/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
